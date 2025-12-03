@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💬 Ollama Chat Lab - Interface Moderne</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💬</text></svg>">
+</head>
+<body>
+    <!-- Bouton Toggle pour Mobile -->
+    <button id="toggle-sidebar" aria-label="Toggle sidebar">☰</button>
+    
+    <div id="app">
+        <!-- Sidebar Historique -->
+        <aside id="sidebar">
+            <div id="sidebar-header">
+                <h2>📚 Historique</h2>
+                <button id="new-chat-btn">
+                    <span>➕</span>
+                    Nouvelle Conversation
+                </button>
+            </div>
+            <div id="history-list">
+                <!-- Les conversations seront chargées ici dynamiquement -->
+            </div>
+        </aside>
+
+        <!-- Zone de Chat Principale -->
+        <main id="main-content">
+            <header id="chat-header">
+                <h1>💬 Ollama Chat Lab</h1>
+                <div class="model-selector">
+  <label for="model-select">🤖 Modèle :</label>
+  <select id="model-select">
+    <option value="llama3.2">Llama 3.2</option>
+    <option value="gemma3">Gemma 3</option>
+    <option value="mistral">Mistral</option>
+  </select>
+</div>
+            </header>
+            
+            <div id="chat" class="chat">
+                <!-- Les messages apparaîtront ici -->
+            </div>
+            
+            <footer id="chat-footer">
+                <form id="msgForm">
+                    <input 
+                        id="msg" 
+                        type="text" 
+                        placeholder="Posez votre question..." 
+                        autocomplete="off"
+                        aria-label="Message input"
+                    >
+                    <button type="submit" aria-label="Envoyer le message">
+                        Envoyer ✈️
+                    </button>
+                </form>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
